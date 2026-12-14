@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sfdc.com/2006/04/metadata">
+    <fullName>Start_Date__c</fullName>
+    <description>Synthetic example description for the Start Date field.</description>
+    <label>Start Date</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

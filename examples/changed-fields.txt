@@ -1,0 +1,4 @@
+# Synthetic reviewed list: one Object__c.Field__c per line.
+Project__c.Status__c
+Project__c.Budget__c
+Project__c.Priority__c
