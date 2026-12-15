@@ -1,3 +1,5 @@
+<img src=".github/branding/tidal-swing-wave.png" alt="Tidal Swing wave" width="80" height="80">
+
 # Salesforce Change Brief
 
 A small, read-only Python CLI that turns a local Salesforce DX project into a Markdown onboarding brief for a team or an agent. Version 0.1.0, built by [Tidal Swing](https://tidalswing.ai/).
