@@ -4,7 +4,7 @@
 
 A small, read-only Python CLI that turns a local Salesforce DX project into a Markdown onboarding brief for a team or an agent. Version 0.1.0, built by [Tidal Swing](https://tidalswing.ai/).
 
-It lists custom fields, their type, existing description/help text and evidence file, then shows known static references to those fields in local Flow, Apex and permission set files. It drafts review placeholders and questions only; it does not infer business meaning, add descriptions or deploy anything.
+It lists custom fields on supported custom objects, custom metadata types, and platform events, along with their type, existing description/help text and evidence file, then shows known static references to those fields in local Flow, Apex and permission set files. It drafts review placeholders and questions only; it does not infer business meaning, add descriptions or deploy anything.
 
 ## Installation
 
@@ -19,7 +19,7 @@ python3 sf_change_brief.py examples/sample-project --changed-fields examples/cha
 Usage: `python3 sf_change_brief.py PROJECT_DIR [--changed-fields FILE]`
 
 - `PROJECT_DIR`: a local SFDX project. `sfdx-project.json` `packageDirectories` are used; `force-app` is the default only if that file is absent.
-- `--changed-fields`: optional reviewed list, one `Object__c.Field__c` per line (`#` comments allowed). Without it, all local custom fields are reported. Malformed lines are rejected and shown; duplicates are ignored.
+- `--changed-fields`: optional reviewed list, one `Object__c.Field__c` per line (`#` comments allowed). Without it, fields on supported local custom objects, custom metadata types, and platform events are reported. Custom fields on standard objects such as Account are not included. Malformed lines are rejected and shown; duplicates are ignored.
 
 Output goes to stdout. The tool writes no files, runs no subprocesses, uses no network and has no telemetry. Evidence paths are relative to the project root.
 
@@ -49,3 +49,5 @@ python3 -m unittest discover -s tests -v
 ## Credit and license
 
 [MIT License](LICENSE). Keep actual org metadata and generated briefs private unless approved for sharing.
+
+Explore the [Tidal Swing open-source library](https://github.com/tidalswing).
