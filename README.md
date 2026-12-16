@@ -46,6 +46,10 @@ Rejects `packageDirectories` paths that are absolute or escape the root, and ski
 python3 -m unittest discover -s tests -v
 ```
 
+## How it fits with Quotient
+
+Generate the brief locally without Quotient. Teams using the optional paid [Quotient](https://quotient.technology/) harness can use the Markdown as a read-only handoff for developers and agents before deploying Salesforce changes. No integration is bundled.
+
 ## Credit and license
 
 [MIT License](LICENSE). Keep actual org metadata and generated briefs private unless approved for sharing.
